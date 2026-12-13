@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 NVIDIA Corporation
+
+name: Renovate operator validation
+on:
+  push:
+    tags: [jobset-check-efa10293]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: read
+  statuses: write
+
+jobs:
+  validate:
+    if: github.repository == 'AviadHayumi/workload-map'
+    uses: ./.github/workflows/renovate-operators.yaml
+    with:
+      operator: jobset
+      base-branch: renovate-operator-recordings
