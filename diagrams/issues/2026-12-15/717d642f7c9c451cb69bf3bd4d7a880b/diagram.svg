@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Stop replica totals at the int32 boundary</title>
+<desc id="desc">A valid-looking pair of scales can produce a total that the public return type cannot hold.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">SDK  /  ISSUE 06</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Stop replica totals at the int32 boundary</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">A valid-looking pair of scales can produce a total that the public return type cannot hold.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Check both addition and multiplication while preserving the public int32 return type.</text>
+<rect x="60" y="175" width="1160" height="115" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="167.72" y="240.00" font-family="Arial, sans-serif" font-size="44" fill="#172B4D" font-weight="700" xml:space="preserve">50,000</text>
+<text x="398.73" y="243.00" font-family="Arial, sans-serif" font-size="42" fill="#596B80" xml:space="preserve">×</text>
+<text x="522.72" y="240.00" font-family="Arial, sans-serif" font-size="44" fill="#172B4D" font-weight="700" xml:space="preserve">50,000</text>
+<text x="762.73" y="243.00" font-family="Arial, sans-serif" font-size="42" fill="#596B80" xml:space="preserve">=</text>
+<text x="899.19" y="234.00" font-family="Arial, sans-serif" font-size="37" fill="#C04447" font-weight="700" xml:space="preserve">2,500,000,000</text>
+<text x="60.00" y="344.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" font-weight="700" xml:space="preserve">NONNEGATIVE INT32 RANGE</text>
+<rect x="60" y="389" width="996" height="36" rx="5" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<rect x="1056" y="389" width="164" height="36" rx="5" fill="#FFF4F3" stroke="#FFF4F3" stroke-width="1.5"/>
+<polyline points="1056,365 1056,450" fill="none" stroke="#C04447" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60.00" y="461.00" font-family="Arial, sans-serif" font-size="22" fill="#172B4D" xml:space="preserve">0</text>
+<text x="877.34" y="466.00" font-family="Arial, sans-serif" font-size="27" fill="#172B4D" font-weight="700" xml:space="preserve">2,147,483,647</text>
+<text x="1075.00" y="463.00" font-family="Arial, sans-serif" font-size="21" fill="#C04447" font-weight="700" xml:space="preserve">too large</text>
+<text x="77.00" y="411.00" font-family="Arial, sans-serif" font-size="21" fill="#0969DA" xml:space="preserve">Representable scheduling totals</text>
+<rect x="60" y="535" width="550" height="125" rx="12" fill="#FFF4F3" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="82.00" y="568.00" font-family="Arial, sans-serif" font-size="17" fill="#C04447" font-weight="700" xml:space="preserve">DESCRIBED WRAPAROUND</text>
+<text x="82.00" y="622.00" font-family="Arial, sans-serif" font-size="35" fill="#C04447" font-weight="700" xml:space="preserve">-1,794,967,296</text>
+<text x="82.00" y="650.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">No error</text>
+<rect x="650" y="535" width="570" height="125" rx="12" fill="#EFF6FF" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="672.00" y="568.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" font-weight="700" xml:space="preserve">PROPOSED RESULT</text>
+<text x="672.00" y="617.00" font-family="Arial, sans-serif" font-size="29" fill="#172B4D" font-weight="700" xml:space="preserve">Return an overflow error</text>
+<text x="672.00" y="650.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Check multiplication and addition</text>
+</svg>

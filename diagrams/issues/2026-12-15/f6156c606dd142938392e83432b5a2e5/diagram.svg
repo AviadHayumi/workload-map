@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Show the value and where it came from</title>
+<desc id="desc">Proposed config view explains the existing output setting without a cluster call.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">KLI  /  ISSUE 20</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Show the value and where it came from</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Proposed config view explains the existing output setting without a cluster call.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.00" y="181.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" font-weight="700" xml:space="preserve">EXAMPLE: KARTA_OUTPUT=json</text>
+<rect x="64" y="218" width="540" height="83" rx="12" fill="#F5F8FC" stroke="#F5F8FC" stroke-width="1.5"/>
+<text x="86.00" y="264.00" font-family="Arial, sans-serif" font-size="24" fill="#596B80" font-weight="700" xml:space="preserve">Flag</text>
+<text x="288.00" y="264.00" font-family="Arial, sans-serif" font-size="21" fill="#596B80" xml:space="preserve">not supplied</text>
+<polyline points="90,301 90,320" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="85.84398742012665,312.01704569498645 90,320 94.15601257987335,312.01704569498645" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="326" width="540" height="83" rx="12" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="86.00" y="372.00" font-family="Arial, sans-serif" font-size="24" fill="#0969DA" font-weight="700" xml:space="preserve">Environment</text>
+<text x="288.00" y="372.00" font-family="Arial, sans-serif" font-size="21" fill="#0969DA" xml:space="preserve">KARTA_OUTPUT=json</text>
+<polyline points="90,409 90,428" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="85.84398742012665,420.01704569498645 90,428 94.15601257987335,420.01704569498645" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="434" width="540" height="83" rx="12" fill="#F5F8FC" stroke="#F5F8FC" stroke-width="1.5"/>
+<text x="86.00" y="480.00" font-family="Arial, sans-serif" font-size="24" fill="#596B80" font-weight="700" xml:space="preserve">Config file</text>
+<text x="288.00" y="480.00" font-family="Arial, sans-serif" font-size="21" fill="#596B80" xml:space="preserve">lower-priority input</text>
+<polyline points="90,517 90,536" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="85.84398742012665,528.0170456949865 90,536 94.15601257987335,528.0170456949865" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="542" width="540" height="83" rx="12" fill="#F5F8FC" stroke="#F5F8FC" stroke-width="1.5"/>
+<text x="86.00" y="588.00" font-family="Arial, sans-serif" font-size="24" fill="#596B80" font-weight="700" xml:space="preserve">Default</text>
+<text x="288.00" y="588.00" font-family="Arial, sans-serif" font-size="21" fill="#596B80" xml:space="preserve">fallback value</text>
+<polyline points="604,368 754,368" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="746.0170456949865,372.15601257987333 754,368 746.0170456949865,363.84398742012667" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="661.99" y="353.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" xml:space="preserve">wins</text>
+<rect x="754" y="264" width="462" height="306" rx="12" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="780.00" y="305.00" font-family="Arial, sans-serif" font-size="18" fill="#0969DA" font-weight="700" xml:space="preserve">kli config view</text>
+<text x="780.00" y="371.00" font-family="Arial, sans-serif" font-size="31" fill="#0969DA" font-weight="700" xml:space="preserve">output = json</text>
+<polyline points="780,401 1190,401" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="780.00" y="452.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" xml:space="preserve">Source: environment</text>
+<text x="780.00" y="500.00" font-family="Menlo, monospace" font-size="23" fill="#172B4D" xml:space="preserve">KARTA_OUTPUT</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Show only the existing output setting. No kubeconfig contents, cluster reads or new settings.</text>
+</svg>

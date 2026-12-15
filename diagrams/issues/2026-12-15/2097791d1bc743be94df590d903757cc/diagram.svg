@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">One validation result must cover the whole input</title>
+<desc id="desc">Early idea: verify whether the parser can ignore an additional YAML document.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">KLI  /  ISSUE 31</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">One validation result must cover the whole input</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Early idea: verify whether the parser can ignore an additional YAML document.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.00" y="181.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" font-weight="700" xml:space="preserve">FILE OR STANDARD INPUT</text>
+<rect x="64" y="218" width="420" height="402" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="90.00" y="265.00" font-family="Arial, sans-serif" font-size="26" fill="#172B4D" font-weight="700" xml:space="preserve">Document 1</text>
+<text x="90.00" y="312.00" font-family="Arial, sans-serif" font-size="23" fill="#596B80" xml:space="preserve">A Karta definition</text>
+<polyline points="90,361 458,361" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90.00" y="403.00" font-family="Menlo, monospace" font-size="29" fill="#7055AD" xml:space="preserve">---</text>
+<text x="90.00" y="468.00" font-family="Arial, sans-serif" font-size="26" fill="#7055AD" font-weight="700" xml:space="preserve">Document 2</text>
+<text x="90.00" y="515.00" font-family="Arial, sans-serif" font-size="23" fill="#596B80" xml:space="preserve">Additional input</text>
+<polyline points="484,420 590,420" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="582.0170456949865,424.15601257987333 590,420 582.0170456949865,415.84398742012667" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="522.74" y="405.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" xml:space="preserve">parse</text>
+<rect x="590" y="318" width="286" height="199" rx="12" fill="#EFF6FF" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="590" y="334" width="3" height="167" rx="1" fill="#0969DA" stroke="#0969DA" stroke-width="1.5"/>
+<text x="612.00" y="361.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Single-document</text>
+<text x="612.00" y="392.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">check</text>
+<text x="612.00" y="437.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Confirm the stream ends</text>
+<text x="612.00" y="466.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">after one definition</text>
+<polyline points="876,420 948,420" fill="none" stroke="#C04447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="940.0170456949865,424.15601257987333 948,420 940.0170456949865,415.84398742012667" fill="none" stroke="#C04447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="948" y="318" width="268" height="199" rx="12" fill="#FFF4F3" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="948" y="334" width="3" height="167" rx="1" fill="#C04447" stroke="#C04447" stroke-width="1.5"/>
+<text x="970.00" y="361.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Reject extra input</text>
+<text x="970.00" y="406.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Do not report partial</text>
+<text x="970.00" y="435.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">validation as success</text>
+<text x="590.00" y="588.00" font-family="Arial, sans-serif" font-size="23" fill="#7055AD" font-weight="700" xml:space="preserve">Proposed behavior if the parser gap is confirmed</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Early idea, not a reproduced bug: check parser behavior and cover both files and stdin.</text>
+</svg>

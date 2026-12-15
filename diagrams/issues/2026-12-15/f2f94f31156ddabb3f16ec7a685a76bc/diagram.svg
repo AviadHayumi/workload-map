@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Reject an impossible kind at configuration load</title>
+<desc id="desc">A malformed required kind reaches watch setup; a malformed ignored kind never matches an owner.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">EXPORTER  /  ISSUE 35</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Reject an impossible kind at configuration load</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">A malformed required kind reaches watch setup; a malformed ignored kind never matches an owner.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="197.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">A selection list entry</text>
+<rect x="40" y="244" width="281" height="109" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="60.00" y="274.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" xml:space="preserve">API group</text>
+<text x="60.00" y="322.00" font-family="Menlo, monospace" font-size="31" fill="#172B4D" font-weight="700" xml:space="preserve">apps</text>
+<rect x="337" y="244" width="207" height="109" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="357.00" y="274.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" xml:space="preserve">Version</text>
+<text x="357.00" y="322.00" font-family="Menlo, monospace" font-size="31" fill="#172B4D" font-weight="700" xml:space="preserve">v1</text>
+<rect x="560" y="244" width="538" height="109" rx="12" fill="#FFF4F3" stroke="#E8BEBD" stroke-width="1.5"/>
+<text x="580.00" y="274.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" xml:space="preserve">Kind</text>
+<text x="580.00" y="322.00" font-family="Menlo, monospace" font-size="31" fill="#C04447" font-weight="700" xml:space="preserve">Deployment!</text>
+<text x="1157.34" y="319.00" font-family="Arial, sans-serif" font-size="46" fill="#C04447" font-weight="700" xml:space="preserve">!</text>
+<rect x="40" y="416" width="1200" height="122" rx="12" fill="#EFF6FF" stroke="#B9D4F7" stroke-width="1.5"/>
+<text x="64.00" y="461.00" font-family="Arial, sans-serif" font-size="24" fill="#0969DA" font-weight="700" xml:space="preserve">Proposed validation error</text>
+<text x="64.00" y="504.00" font-family="Menlo, monospace" font-size="24" fill="#C04447" xml:space="preserve">selection.requiredWatchKinds[0]: invalid kind &quot;Deployment!&quot;</text>
+<text x="40.00" y="610.00" font-family="Arial, sans-serif" font-size="22" fill="#16704A" font-weight="700" xml:space="preserve">Still accepted</text>
+<rect x="221" y="583" width="96.125" height="40" rx="8" fill="#EFF9F3" stroke="#EFF9F3" stroke-width="1.5"/>
+<text x="233.00" y="610.00" font-family="Arial, sans-serif" font-size="22" fill="#16704A" font-weight="700" xml:space="preserve">v1/Pod</text>
+<rect x="381" y="583" width="237.9375" height="40" rx="8" fill="#EFF9F3" stroke="#EFF9F3" stroke-width="1.5"/>
+<text x="393.00" y="610.00" font-family="Arial, sans-serif" font-size="22" fill="#16704A" font-weight="700" xml:space="preserve">apps/v1/Deployment</text>
+<text x="40.00" y="664.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Apply the same syntax checks to ignoredOwnerKinds and direct Config.Validate calls.</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">The malformed value was accepted in a local test. No Kubernetes watch was started.</text>
+</svg>

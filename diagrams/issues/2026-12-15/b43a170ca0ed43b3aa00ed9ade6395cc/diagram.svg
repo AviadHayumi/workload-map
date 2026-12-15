@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Keep the useful output; make warnings actionable</title>
+<desc id="desc">Proposed --warnings-as-errors gives automation a stricter success condition.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">KLI  /  ISSUE 21</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Keep the useful output; make warnings actionable</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Proposed --warnings-as-errors gives automation a stricter success condition.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="164" width="1152" height="84" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="86.00" y="204.00" font-family="Menlo, monospace" font-size="23" fill="#0969DA" font-weight="700" xml:space="preserve">$ kli describe jobset/train --warnings-as-errors</text>
+<polyline points="86,223 1194,223" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.00" y="303.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" font-weight="700" xml:space="preserve">THE SAME INFORMATION</text>
+<rect x="64" y="330" width="550" height="157" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="86.00" y="373.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">stdout</text>
+<text x="86.00" y="418.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Available workload view</text>
+<rect x="666" y="330" width="550" height="157" rx="12" fill="#FFF9EB" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="666" y="346" width="3" height="125" rx="1" fill="#966000" stroke="#966000" stroke-width="1.5"/>
+<text x="688.00" y="373.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">stderr</text>
+<text x="688.00" y="418.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Warning: 1 Pod could not be attributed</text>
+<polyline points="339,487 339,533 640,533 640,575" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="635.8439874201266,567.0170456949865 640,575 644.1560125798734,567.0170456949865" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="941,487 941,533 640,533" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="575" width="1152" height="93" rx="12" fill="#FFF4F3" stroke="#FFF4F3" stroke-width="1.5"/>
+<text x="90.00" y="630.00" font-family="Arial, sans-serif" font-size="28" fill="#C04447" font-weight="700" xml:space="preserve">Exit: nonzero</text>
+<text x="508.00" y="630.00" font-family="Arial, sans-serif" font-size="25" fill="#C04447" xml:space="preserve">Automation can reject the incomplete result</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Without the flag, success-with-warnings remains. Keep warnings once and preserve existing errors.</text>
+</svg>

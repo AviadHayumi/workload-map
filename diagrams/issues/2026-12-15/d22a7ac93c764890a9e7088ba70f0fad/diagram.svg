@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Catch invalid values before Helm renders them</title>
+<desc id="desc">Types and numeric ranges belong at the chart input, before unusable manifests are produced.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">HELM CHART  /  ISSUE 28</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Catch invalid values before Helm renders them</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Types and numeric ranges belong at the chart input, before unusable manifests are produced.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="182" width="386" height="371" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="64.00" y="227.00" font-family="Arial, sans-serif" font-size="26" fill="#172B4D" font-weight="700" xml:space="preserve">Chart values</text>
+<text x="64.00" y="292.00" font-family="Menlo, monospace" font-size="23" fill="#172B4D" xml:space="preserve">replicaCount:</text>
+<rect x="64" y="309" width="47.109375" height="44" rx="8" fill="#FFF4F3" stroke="#FFF4F3" stroke-width="1.5"/>
+<text x="76.00" y="340.00" font-family="Arial, sans-serif" font-size="26" fill="#C04447" font-weight="700" xml:space="preserve">-1</text>
+<text x="64.00" y="412.00" font-family="Menlo, monospace" font-size="23" fill="#172B4D" xml:space="preserve">ports.health:</text>
+<rect x="64" y="429" width="96.265625" height="44" rx="8" fill="#FFF4F3" stroke="#FFF4F3" stroke-width="1.5"/>
+<text x="76.00" y="460.00" font-family="Arial, sans-serif" font-size="26" fill="#C04447" font-weight="700" xml:space="preserve">70000</text>
+<polyline points="446,364 558,364" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0170456949865,368.15601257987333 558,364 550.0170456949865,359.84398742012667" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="476.70" y="349.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" xml:space="preserve">validate</text>
+<rect x="580" y="246" width="296" height="239" rx="12" fill="#EFF6FF" stroke="#BAD7FA" stroke-width="1.5"/>
+<text x="679.81" y="222.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" font-weight="700" xml:space="preserve">PROPOSED</text>
+<text x="634.80" y="295.00" font-family="Arial, sans-serif" font-size="26" fill="#0969DA" font-weight="700" xml:space="preserve">Values schema</text>
+<text x="699.32" y="355.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" xml:space="preserve">types</text>
+<text x="691.98" y="396.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" xml:space="preserve">enums</text>
+<text x="645.30" y="437.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" xml:space="preserve">numeric ranges</text>
+<polyline points="896,365 1010,365" fill="none" stroke="#C04447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1002.0170456949865,369.15601257987333 1010,365 1002.0170456949865,360.84398742012667" fill="none" stroke="#C04447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1032" y="305" width="114.75" height="41" rx="8" fill="#FFF4F3" stroke="#FFF4F3" stroke-width="1.5"/>
+<text x="1044.00" y="333.00" font-family="Arial, sans-serif" font-size="23" fill="#C04447" font-weight="700" xml:space="preserve">REJECT</text>
+<text x="1032.00" y="384.00" font-family="Arial, sans-serif" font-size="24" fill="#C04447" font-weight="700" xml:space="preserve">Do not render</text>
+<text x="1032.00" y="415.00" font-family="Arial, sans-serif" font-size="24" fill="#C04447" font-weight="700" xml:space="preserve">invalid fields</text>
+<rect x="40" y="585" width="1200" height="84" rx="12" fill="#FFF4F3" stroke="#FFF4F3" stroke-width="1.5"/>
+<text x="64.00" y="622.00" font-family="Menlo, monospace" font-size="23" fill="#C04447" xml:space="preserve">replicaCount must be nonnegative</text>
+<text x="64.00" y="657.00" font-family="Menlo, monospace" font-size="23" fill="#C04447" xml:space="preserve">ports.health must be within 1–65535</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Keep free-form Kubernetes maps extensible and retain supported FIPS boolean compatibility.</text>
+</svg>

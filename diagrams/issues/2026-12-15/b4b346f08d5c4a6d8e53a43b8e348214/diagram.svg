@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Verify the workload type before its fields</title>
+<desc id="desc">A matching object shape does not prove that a catalog definition supports that workload.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">CATALOG VERIFIER  /  ISSUE 26</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Verify the workload type before its fields</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">A matching object shape does not prove that a catalog definition supports that workload.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58.00" y="206.00" font-family="Arial, sans-serif" font-size="25" fill="#172B4D" font-weight="700" xml:space="preserve">Definition expects</text>
+<text x="538.00" y="206.00" font-family="Arial, sans-serif" font-size="25" fill="#172B4D" font-weight="700" xml:space="preserve">Manifest contains</text>
+<text x="1030.00" y="206.00" font-family="Arial, sans-serif" font-size="25" fill="#172B4D" font-weight="700" xml:space="preserve">Compare</text>
+<rect x="40" y="244" width="1198" height="79" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="60.00" y="273.00" font-family="Menlo, monospace" font-size="17" fill="#596B80" xml:space="preserve">group</text>
+<text x="60.00" y="304.00" font-family="Menlo, monospace" font-size="25" fill="#172B4D" xml:space="preserve">apps</text>
+<text x="540.00" y="304.00" font-family="Menlo, monospace" font-size="25" fill="#172B4D" xml:space="preserve">apps</text>
+<rect x="1030" y="265" width="105.15625" height="38" rx="8" fill="#EFF9F3" stroke="#EFF9F3" stroke-width="1.5"/>
+<text x="1042.00" y="291.00" font-family="Arial, sans-serif" font-size="20" fill="#16704A" font-weight="700" xml:space="preserve">matches</text>
+<rect x="40" y="346" width="1198" height="79" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="60.00" y="375.00" font-family="Menlo, monospace" font-size="17" fill="#596B80" xml:space="preserve">version</text>
+<text x="60.00" y="406.00" font-family="Menlo, monospace" font-size="25" fill="#172B4D" xml:space="preserve">v1</text>
+<text x="540.00" y="406.00" font-family="Menlo, monospace" font-size="25" fill="#172B4D" xml:space="preserve">v1</text>
+<rect x="1030" y="367" width="105.15625" height="38" rx="8" fill="#EFF9F3" stroke="#EFF9F3" stroke-width="1.5"/>
+<text x="1042.00" y="393.00" font-family="Arial, sans-serif" font-size="20" fill="#16704A" font-weight="700" xml:space="preserve">matches</text>
+<rect x="40" y="448" width="1198" height="79" rx="12" fill="#FFF4F3" stroke="#EDC4C3" stroke-width="1.5"/>
+<text x="60.00" y="477.00" font-family="Menlo, monospace" font-size="17" fill="#596B80" xml:space="preserve">kind</text>
+<text x="60.00" y="508.00" font-family="Menlo, monospace" font-size="25" fill="#C04447" xml:space="preserve">Deployment</text>
+<text x="540.00" y="508.00" font-family="Menlo, monospace" font-size="25" fill="#C04447" xml:space="preserve">StatefulSet</text>
+<rect x="1030" y="469" width="117.375" height="38" rx="8" fill="#FFE5E2" stroke="#FFE5E2" stroke-width="1.5"/>
+<text x="1042.00" y="495.00" font-family="Arial, sans-serif" font-size="20" fill="#C04447" font-weight="700" xml:space="preserve">mismatch</text>
+<rect x="40" y="579" width="1200" height="92" rx="12" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="63.00" y="619.00" font-family="Arial, sans-serif" font-size="25" fill="#0969DA" font-weight="700" xml:space="preserve">Proposed: stop before extraction</text>
+<text x="63.00" y="654.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Report expected and actual group / version / kind; return a nonzero exit.</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Also reject missing type metadata. Matching manifests continue through the verifier.</text>
+</svg>

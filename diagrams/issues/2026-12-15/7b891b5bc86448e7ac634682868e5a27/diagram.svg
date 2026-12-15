@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">One ID must not erase another instance</title>
+<desc id="desc">Two extracted worker instances converge on the same map key.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">SDK  /  ISSUE 01</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">One ID must not erase another instance</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Two extracted worker instances converge on the same map key.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Unique IDs and the singleton empty-ID convention remain valid.</text>
+<text x="60.00" y="188.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" font-weight="700" xml:space="preserve">EXTRACTED INSTANCES</text>
+<text x="620.00" y="188.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" font-weight="700" xml:space="preserve">MAP INDEXED BY INSTANCE ID</text>
+<rect x="60" y="220" width="360" height="110" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="80.00" y="251.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" font-weight="700" xml:space="preserve">FIRST</text>
+<text x="80.00" y="295.00" font-family="Arial, sans-serif" font-size="28" fill="#172B4D" font-weight="700" xml:space="preserve">worker</text>
+<text x="265.00" y="293.00" font-family="Arial, sans-serif" font-size="23" fill="#172B4D" xml:space="preserve">replicas 1</text>
+<rect x="60" y="365" width="360" height="110" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="80.00" y="396.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" font-weight="700" xml:space="preserve">SECOND</text>
+<text x="80.00" y="440.00" font-family="Arial, sans-serif" font-size="28" fill="#172B4D" font-weight="700" xml:space="preserve">worker</text>
+<text x="265.00" y="438.00" font-family="Arial, sans-serif" font-size="23" fill="#172B4D" xml:space="preserve">replicas 2</text>
+<rect x="620" y="220" width="580" height="255" rx="12" fill="white" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="620" y="220" width="580" height="54" rx="10" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="645.00" y="253.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" font-weight="700" xml:space="preserve">KEY</text>
+<text x="860.00" y="253.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" font-weight="700" xml:space="preserve">VALUE</text>
+<text x="645.00" y="347.00" font-family="Arial, sans-serif" font-size="29" fill="#172B4D" font-weight="700" xml:space="preserve">worker</text>
+<text x="860.00" y="321.00" font-family="Menlo, monospace" font-size="27" fill="#596B80" xml:space="preserve">replicas: 1</text>
+<polyline points="854,315 1070,315" fill="none" stroke="#C04447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860.00" y="378.00" font-family="Menlo, monospace" font-size="27" fill="#C04447" xml:space="preserve">replicas: 2</text>
+<rect x="860" y="411" width="162.84375" height="35" rx="8" fill="#FFF4F3" stroke="#FFF4F3" stroke-width="1.5"/>
+<text x="872.00" y="434.00" font-family="Arial, sans-serif" font-size="17" fill="#C04447" font-weight="700" xml:space="preserve">First value is lost</text>
+<polyline points="420,275 485,275 485,326 606,326" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="598.0170456949865,330.15601257987333 606,326 598.0170456949865,321.84398742012667" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="420,420 540,420 540,355 606,355" fill="none" stroke="#C04447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="598.0170456949865,359.15601257987333 606,355 598.0170456949865,350.84398742012667" fill="none" stroke="#C04447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="487.48" y="246.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" xml:space="preserve">insert</text>
+<text x="477.98" y="470.00" font-family="Arial, sans-serif" font-size="18" fill="#C04447" xml:space="preserve">overwrite</text>
+<rect x="60" y="540" width="1140" height="112" rx="12" fill="#EFF6FF" stroke="#BBD6F5" stroke-width="1.5"/>
+<rect x="81" y="560" width="114.71875" height="34" rx="8" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="93.00" y="582.00" font-family="Arial, sans-serif" font-size="16" fill="#0969DA" font-weight="700" xml:space="preserve">PROPOSED</text>
+<text x="242.00" y="580.00" font-family="Arial, sans-serif" font-size="25" fill="#172B4D" font-weight="700" xml:space="preserve">Reject the duplicate before insertion</text>
+<text x="242.00" y="620.00" font-family="Arial, sans-serif" font-size="23" fill="#596B80" xml:space="preserve">Return the component and duplicate ID: &quot;worker&quot;</text>
+</svg>

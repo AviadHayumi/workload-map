@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Zero recorded tests must not look successful</title>
+<desc id="desc">A misspelled flow filter selects no recording, but the draft reports exit 0.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">E2E RECORDING  /  ISSUE 23</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Zero recorded tests must not look successful</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">A misspelled flow filter selects no recording, but the draft reports exit 0.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="171" width="1200" height="102" rx="12" fill="#F8FAFD" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="40" y="171" width="1200" height="44" rx="10" fill="#EEF2F7" stroke="#EEF2F7" stroke-width="1.5"/>
+<circle cx="60" cy="193" r="4" fill="#A5B2C1" stroke="#A5B2C1" stroke-width="1.5"/>
+<circle cx="77" cy="193" r="4" fill="#A5B2C1" stroke="#A5B2C1" stroke-width="1.5"/>
+<circle cx="94" cy="193" r="4" fill="#A5B2C1" stroke="#A5B2C1" stroke-width="1.5"/>
+<text x="125.00" y="198.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" font-weight="700" xml:space="preserve">Requested recording run</text>
+<text x="65.00" y="251.00" font-family="Menlo, monospace" font-size="23" fill="#172B4D" xml:space="preserve">make record-e2e WORKLOADS=pod FLOW=does-not-exist</text>
+<text x="60.00" y="335.00" font-family="Arial, sans-serif" font-size="23" fill="#172B4D" font-weight="700" xml:space="preserve">Available flows</text>
+<rect x="60" y="359" width="390" height="52" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="79.00" y="392.00" font-family="Menlo, monospace" font-size="22" fill="#596B80" xml:space="preserve">pod / running</text>
+<rect x="60" y="428" width="390" height="52" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="79.00" y="461.00" font-family="Menlo, monospace" font-size="22" fill="#596B80" xml:space="preserve">pod / completed</text>
+<rect x="60" y="497" width="390" height="52" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="79.00" y="530.00" font-family="Menlo, monospace" font-size="22" fill="#596B80" xml:space="preserve">deployment / running</text>
+<polyline points="472,444 590,444" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="582.0170456949865,448.15601257987333 590,444 582.0170456949865,439.84398742012667" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="515.95" y="429.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">filter</text>
+<rect x="611" y="350" width="236" height="198" rx="12" fill="#FFF4F3" stroke="#F0C9C6" stroke-width="1.5"/>
+<text x="683.48" y="388.00" font-family="Arial, sans-serif" font-size="22" fill="#C04447" font-weight="700" xml:space="preserve">Matches</text>
+<text x="705.81" y="475.00" font-family="Arial, sans-serif" font-size="78" fill="#C04447" font-weight="700" xml:space="preserve">0</text>
+<text x="650.78" y="524.00" font-family="Arial, sans-serif" font-size="20" fill="#C04447" xml:space="preserve">Nothing recorded</text>
+<polyline points="864,444 956,444" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="948.0170456949865,448.15601257987333 956,444 948.0170456949865,439.84398742012667" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="977.00" y="369.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" xml:space="preserve">Current per draft</text>
+<rect x="977" y="385" width="85.375" height="42" rx="8" fill="#FFF4F3" stroke="#FFF4F3" stroke-width="1.5"/>
+<text x="989.00" y="414.00" font-family="Arial, sans-serif" font-size="24" fill="#C04447" font-weight="700" xml:space="preserve">exit 0</text>
+<text x="977.00" y="492.00" font-family="Arial, sans-serif" font-size="18" fill="#0969DA" xml:space="preserve">Proposed</text>
+<rect x="977" y="508" width="159.46875" height="41" rx="8" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="989.00" y="536.00" font-family="Arial, sans-serif" font-size="23" fill="#0969DA" font-weight="700" xml:space="preserve">nonzero exit</text>
+<rect x="60" y="597" width="1160" height="68" rx="12" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="84.00" y="639.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Require a match; name the filters that selected no recording.</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Matching runs stay unchanged. The empty-selection check can run without a cluster.</text>
+</svg>

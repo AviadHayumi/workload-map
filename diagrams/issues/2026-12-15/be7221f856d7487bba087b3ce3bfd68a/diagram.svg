@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Make workload names ready for the next command</title>
+<desc id="desc">Proposed -o name output: one unambiguous TYPE/NAME token per result.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">KLI  /  ISSUE 19</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Make workload names ready for the next command</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Proposed -o name output: one unambiguous TYPE/NAME token per result.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.00" y="181.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" font-weight="700" xml:space="preserve">IDENTITY OF ONE RESULT</text>
+<rect x="64" y="214" width="702" height="133" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="86.00" y="257.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Type token</text>
+<text x="86.00" y="302.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">jobset.v1alpha2.jobset.x-k8s.io</text>
+<text x="820.45" y="290.00" font-family="Arial, sans-serif" font-size="40" fill="#0969DA" font-weight="700" xml:space="preserve">/</text>
+<rect x="886" y="214" width="330" height="133" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="908.00" y="257.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Object name</text>
+<text x="908.00" y="302.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">train</text>
+<polyline points="415,347 415,388 640,388 640,428" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="635.8439874201266,420.01704569498645 640,428 644.1560125798734,420.01704569498645" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1051,347 1051,388 640,388" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="428" width="1152" height="154" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="86.00" y="469.00" font-family="Menlo, monospace" font-size="24" fill="#0969DA" font-weight="700" xml:space="preserve">$ kli get jobset -n demo -o name</text>
+<polyline points="86,487 1194,487" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86.00" y="530.00" font-family="Menlo, monospace" font-size="24" fill="#172B4D" xml:space="preserve">jobset.v1alpha2.jobset.x-k8s.io/train</text>
+<rect x="64" y="628" width="260" height="39" rx="8" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="76.00" y="655.00" font-family="Arial, sans-serif" font-size="21" fill="#0969DA" font-weight="700" xml:space="preserve">One token per line</text>
+<rect x="368" y="628" width="244" height="39" rx="8" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="380.00" y="655.00" font-family="Arial, sans-serif" font-size="21" fill="#0969DA" font-weight="700" xml:space="preserve">No table headers</text>
+<rect x="656" y="628" width="400" height="39" rx="8" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="668.00" y="655.00" font-family="Arial, sans-serif" font-size="21" fill="#0969DA" font-weight="700" xml:space="preserve">Accepted TYPE/NAME syntax</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Cross-type results must remain unambiguous. Cover collisions, core kinds and empty output.</text>
+</svg>

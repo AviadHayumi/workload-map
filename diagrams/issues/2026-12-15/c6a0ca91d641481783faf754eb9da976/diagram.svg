@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">One time budget for the whole command</title>
+<desc id="desc">Proposed command deadline spans discovery, definitions and workload reads.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">KLI  /  ISSUE 22</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">One time budget for the whole command</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Proposed command deadline spans discovery, definitions and workload reads.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="164" width="1152" height="82" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="86.00" y="205.00" font-family="Menlo, monospace" font-size="24" fill="#0969DA" font-weight="700" xml:space="preserve">$ kli get --all-types --timeout=10s</text>
+<polyline points="86,223 1194,223" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.00" y="303.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" font-weight="700" xml:space="preserve">ILLUSTRATIVE REQUEST SEQUENCE</text>
+<polyline points="92,512 1185,512" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="92,503 92,521" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68.00" y="558.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">0s</text>
+<polyline points="450,503 450,521" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="426.00" y="558.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">4s</text>
+<polyline points="808,503 808,521" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="784.00" y="558.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">8s</text>
+<polyline points="987,503 987,521" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="963.00" y="558.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">10s</text>
+<rect x="92" y="370" width="334" height="112" rx="12" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="109.00" y="430.00" font-family="Arial, sans-serif" font-size="23" fill="#0969DA" font-weight="700" xml:space="preserve">Discovery</text>
+<rect x="450" y="370" width="334" height="112" rx="12" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="467.00" y="430.00" font-family="Arial, sans-serif" font-size="23" fill="#0969DA" font-weight="700" xml:space="preserve">Definitions</text>
+<rect x="808" y="370" width="179" height="112" rx="12" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="825.00" y="430.00" font-family="Arial, sans-serif" font-size="23" fill="#0969DA" font-weight="700" xml:space="preserve">Read Pods</text>
+<rect x="987" y="370" width="198" height="112" rx="12" fill="#FFF4F3" stroke="#C04447" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="1004.00" y="419.00" font-family="Arial, sans-serif" font-size="21" fill="#C04447" xml:space="preserve">Outstanding</text>
+<text x="1004.00" y="447.00" font-family="Arial, sans-serif" font-size="21" fill="#C04447" xml:space="preserve">work cancelled</text>
+<polyline points="987,324 987,523" fill="none" stroke="#C04447" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<rect x="896" y="278" width="180" height="38" rx="8" fill="#FFF4F3" stroke="#FFF4F3" stroke-width="1.5"/>
+<text x="908.00" y="304.00" font-family="Arial, sans-serif" font-size="20" fill="#C04447" font-weight="700" xml:space="preserve">DEADLINE</text>
+<rect x="64" y="608" width="1152" height="71" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="88.00" y="650.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">One shared budget</text>
+<text x="492.00" y="652.00" font-family="Arial, sans-serif" font-size="23" fill="#596B80" xml:space="preserve">Not a fresh timeout for every request</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">A command timeout returns an error and nonzero exit. Per-request timeout remains separate.</text>
+</svg>

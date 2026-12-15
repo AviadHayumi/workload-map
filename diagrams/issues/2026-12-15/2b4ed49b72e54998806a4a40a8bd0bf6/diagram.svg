@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Give validation results a stable shape</title>
+<desc id="desc">Proposed JSON output lets editors and CI consume findings without parsing prose.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">KLI  /  ISSUE 16</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Give validation results a stable shape</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Proposed JSON output lets editors and CI consume findings without parsing prose.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="178" width="300" height="134" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="86.00" y="221.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Definition file</text>
+<text x="86.00" y="266.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">jobset.yaml</text>
+<polyline points="364,246 460,246" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="452.01704569498645,250.15601257987333 460,246 452.01704569498645,241.84398742012667" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="394.70" y="231.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" xml:space="preserve">validate</text>
+<rect x="460" y="178" width="350" height="134" rx="12" fill="#EFF6FF" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="460" y="194" width="3" height="102" rx="1" fill="#0969DA" stroke="#0969DA" stroke-width="1.5"/>
+<text x="482.00" y="221.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Static validation</text>
+<text x="482.00" y="266.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Produce one report object</text>
+<polyline points="810,246 918,246" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="910.0170456949865,250.15601257987333 918,246 910.0170456949865,241.84398742012667" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="835.03" y="231.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">if needed</text>
+<rect x="918" y="178" width="298" height="134" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="940.00" y="221.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">stderr</text>
+<text x="940.00" y="266.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Kept outside the JSON</text>
+<polyline points="635,312 635,369" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="630.8439874201266,361.01704569498645 635,369 639.1560125798734,361.01704569498645" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="659.00" y="343.00" font-family="Arial, sans-serif" font-size="18" fill="#0969DA" font-weight="700" xml:space="preserve">stdout</text>
+<rect x="235" y="369" width="981" height="260" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="64" y="397" width="112" height="40" rx="8" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="76.00" y="424.00" font-family="Arial, sans-serif" font-size="22" fill="#0969DA" font-weight="700" xml:space="preserve">JSON</text>
+<text x="261.00" y="411.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">{</text>
+<text x="261.00" y="446.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">  &quot;file&quot;: &quot;jobset.yaml&quot;,</text>
+<text x="261.00" y="481.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">  &quot;valid&quot;: true,</text>
+<text x="261.00" y="516.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">  &quot;gvk&quot;: &quot;jobset.x-k8s.io/v1alpha2/JobSet&quot;,</text>
+<text x="261.00" y="551.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">  &quot;findings&quot;: []</text>
+<text x="261.00" y="586.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">}</text>
+<text x="235.00" y="671.00" font-family="Arial, sans-serif" font-size="23" fill="#0969DA" font-weight="700" xml:space="preserve">Editors and CI read fields, not sentence wording.</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">kli validate jobset.yaml -o json. Preserve default text output and existing exit codes.</text>
+</svg>

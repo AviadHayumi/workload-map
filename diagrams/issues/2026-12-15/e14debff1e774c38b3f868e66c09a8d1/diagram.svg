@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Bring one component branch into focus</title>
+<desc id="desc">Proposed subtree selection. A row limit is not the same as choosing a component.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">KLI  /  ISSUE 15</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Bring one component branch into focus</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Proposed subtree selection. A row limit is not the same as choosing a component.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.00" y="183.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" font-weight="700" xml:space="preserve">WORKLOAD TREE</text>
+<rect x="280" y="214" width="250" height="94" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="302.00" y="257.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">train</text>
+<polyline points="405,308 405,350 210,350 210,392" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="205.84398742012667,384.01704569498645 210,392 214.15601257987333,384.01704569498645" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="405,350 575,350 575,392" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="570.8439874201266,384.01704569498645 575,392 579.1560125798734,384.01704569498645" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="84" y="392" width="250" height="94" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="106.00" y="435.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">leader</text>
+<rect x="450" y="392" width="250" height="94" rx="12" fill="#EFF6FF" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="450" y="408" width="3" height="62" rx="1" fill="#0969DA" stroke="#0969DA" stroke-width="1.5"/>
+<text x="472.00" y="435.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">worker</text>
+<polyline points="575,486 575,548" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="570.8439874201266,540.0170456949865 575,548 579.1560125798734,540.0170456949865" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="548" width="250" height="94" rx="12" fill="#EFF6FF" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="472.00" y="591.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">worker-0</text>
+<rect x="474" y="324" width="92.03125" height="35" rx="8" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="486.00" y="347.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" font-weight="700" xml:space="preserve">selected</text>
+<polyline points="700,439 820,439" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="812.0170456949865,443.15601257987333 820,439 812.0170456949865,434.84398742012667" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="740.16" y="424.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" xml:space="preserve">show</text>
+<rect x="820" y="214" width="396" height="428" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="846.00" y="255.00" font-family="Arial, sans-serif" font-size="18" fill="#0969DA" font-weight="700" xml:space="preserve">FOCUSED VIEW</text>
+<text x="846.00" y="312.00" font-family="Arial, sans-serif" font-size="28" fill="#172B4D" font-weight="700" xml:space="preserve">jobs/worker</text>
+<text x="846.00" y="373.00" font-family="Menlo, monospace" font-size="25" fill="#172B4D" xml:space="preserve">worker</text>
+<text x="846.00" y="416.00" font-family="Menlo, monospace" font-size="25" fill="#172B4D" xml:space="preserve">  worker-0</text>
+<polyline points="846,461 1190,461" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="846.00" y="512.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" xml:space="preserve">Associated Pods</text>
+<text x="846.00" y="552.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" xml:space="preserve">Subtree resource totals</text>
+<text x="846.00" y="603.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" xml:space="preserve">Workload status stays separate</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">--component jobs/worker selects a subtree; repeated instances need unambiguous paths.</text>
+</svg>

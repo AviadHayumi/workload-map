@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Follow the workload as its phase changes</title>
+<desc id="desc">Proposed watch mode for one workload type. A snapshot cannot show what changes next.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">KLI  /  ISSUE 12</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Follow the workload as its phase changes</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Proposed watch mode for one workload type. A snapshot cannot show what changes next.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.00" y="181.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" font-weight="700" xml:space="preserve">ONE JOBSET: train</text>
+<rect x="64" y="212" width="340" height="118" rx="12" fill="#FFF9EB" stroke="#FFF9EB" stroke-width="1.5"/>
+<text x="88.00" y="259.00" font-family="Arial, sans-serif" font-size="29" fill="#966000" font-weight="700" xml:space="preserve">Initializing</text>
+<text x="88.00" y="295.00" font-family="Menlo, monospace" font-size="18" fill="#966000" xml:space="preserve">ADDED</text>
+<polyline points="404,270 460,270" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="452.01704569498645,274.15601257987333 460,270 452.01704569498645,265.84398742012667" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="470" y="212" width="340" height="118" rx="12" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="1.5"/>
+<text x="494.00" y="259.00" font-family="Arial, sans-serif" font-size="29" fill="#0969DA" font-weight="700" xml:space="preserve">Running</text>
+<text x="494.00" y="295.00" font-family="Menlo, monospace" font-size="18" fill="#0969DA" xml:space="preserve">MODIFIED</text>
+<polyline points="810,270 866,270" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="858.0170456949865,274.15601257987333 866,270 858.0170456949865,265.84398742012667" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="876" y="212" width="340" height="118" rx="12" fill="#EFF9F3" stroke="#EFF9F3" stroke-width="1.5"/>
+<text x="900.00" y="259.00" font-family="Arial, sans-serif" font-size="29" fill="#16704A" font-weight="700" xml:space="preserve">Completed</text>
+<text x="900.00" y="295.00" font-family="Menlo, monospace" font-size="18" fill="#16704A" xml:space="preserve">MODIFIED</text>
+<rect x="64" y="382" width="1152" height="234" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="86.00" y="421.00" font-family="Menlo, monospace" font-size="22" fill="#0969DA" font-weight="700" xml:space="preserve">$ kli get jobset --watch</text>
+<polyline points="86,441 1194,441" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86.00" y="482.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">EVENT      NAME    PHASE</text>
+<text x="86.00" y="518.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">ADDED      train   Initializing</text>
+<text x="86.00" y="554.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">MODIFIED   train   Running</text>
+<text x="86.00" y="590.00" font-family="Menlo, monospace" font-size="22" fill="#172B4D" xml:space="preserve">MODIFIED   train   Completed</text>
+<text x="64.00" y="661.00" font-family="Arial, sans-serif" font-size="20" fill="#596B80" xml:space="preserve">Initial list resourceVersion</text>
+<polyline points="390,655 540,655" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="532.0170456949865,659.1560125798734 540,655 532.0170456949865,650.8439874201266" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="417.28" y="644.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" xml:space="preserve">continues as</text>
+<text x="566.00" y="661.00" font-family="Arial, sans-serif" font-size="20" fill="#0969DA" font-weight="700" xml:space="preserve">Watch until the user cancels</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">One workload type first; reconnects, expired versions, deletion and cancellation need coverage.</text>
+</svg>

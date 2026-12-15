@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Find unknown JQ functions during validation</title>
+<desc id="desc">Parsing checks syntax. Compilation checks whether function and variable names exist.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">SDK  /  ISSUE 03</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Find unknown JQ functions during validation</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">Parsing checks syntax. Compilation checks whether function and variable names exist.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">The requested check also covers unbound variables; existing safety restrictions stay.</text>
+<rect x="60" y="167" width="1160" height="78" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="85.00" y="215.00" font-family="Menlo, monospace" font-size="28" fill="#172B4D" xml:space="preserve">replicasPath: does_not_exist</text>
+<text x="60.00" y="290.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" font-weight="700" xml:space="preserve">DESCRIBED DRAFT BEHAVIOR</text>
+<rect x="60" y="315" width="340" height="130" rx="12" fill="#EFF9F3" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="82.00" y="358.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Parse</text>
+<text x="82.00" y="403.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Valid syntax</text>
+<rect x="470" y="315" width="340" height="130" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="492.00" y="358.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Validation returns</text>
+<text x="492.00" y="403.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">No compile check</text>
+<rect x="880" y="315" width="340" height="130" rx="12" fill="#FFF4F3" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="902.00" y="358.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Extract workload</text>
+<text x="902.00" y="403.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">JQCompileError</text>
+<polyline points="400,381 457,381" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="449.01704569498645,385.15601257987333 457,381 449.01704569498645,376.84398742012667" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="810,381 867,381" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="859.0170456949865,385.15601257987333 867,381 859.0170456949865,376.84398742012667" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60.00" y="506.00" font-family="Arial, sans-serif" font-size="17" fill="#0969DA" font-weight="700" xml:space="preserve">PROPOSED VALIDATION PIPELINE</text>
+<rect x="60" y="532" width="340" height="130" rx="12" fill="#EFF9F3" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="82.00" y="575.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Parse</text>
+<text x="82.00" y="620.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Valid syntax</text>
+<rect x="470" y="532" width="340" height="130" rx="12" fill="#FFF4F3" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="492.00" y="575.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Compile</text>
+<text x="492.00" y="620.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Unknown function</text>
+<polyline points="400,598 457,598" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="449.01704569498645,602.1560125798734 457,598 449.01704569498645,593.8439874201266" fill="none" stroke="#596B80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="840,542 840,650" fill="none" stroke="#C04447" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="886.00" y="577.00" font-family="Arial, sans-serif" font-size="30" fill="#0969DA" font-weight="700" xml:space="preserve">Stop here</text>
+<text x="886.00" y="616.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">Name replicasPath in</text>
+<text x="886.00" y="645.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">the validation error</text>
+</svg>

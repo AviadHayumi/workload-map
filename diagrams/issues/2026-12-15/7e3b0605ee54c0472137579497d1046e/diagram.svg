@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright (c) 2026 NVIDIA Corporation -->
+<title id="title">Check settings, then exit before startup</title>
+<desc id="desc">A proposed --validate-config flag validates local configuration without needing a cluster.</desc>
+<rect width="1280" height="760" fill="white"/>
+<text x="40.00" y="37.00" font-family="Arial, sans-serif" font-size="16" fill="#596B80" font-weight="700" xml:space="preserve">EXPORTER  /  ISSUE 36</text>
+<text x="40.00" y="86.00" font-family="Arial, sans-serif" font-size="34" fill="#172B4D" font-weight="700" xml:space="preserve">Check settings, then exit before startup</text>
+<text x="40.00" y="120.00" font-family="Arial, sans-serif" font-size="19" fill="#596B80" xml:space="preserve">A proposed --validate-config flag validates local configuration without needing a cluster.</text>
+<polyline points="40,137 1240,137" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="169" width="1200" height="101" rx="12" fill="#F8FAFD" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="40" y="169" width="1200" height="44" rx="10" fill="#EEF2F7" stroke="#EEF2F7" stroke-width="1.5"/>
+<circle cx="60" cy="191" r="4" fill="#A5B2C1" stroke="#A5B2C1" stroke-width="1.5"/>
+<circle cx="77" cy="191" r="4" fill="#A5B2C1" stroke="#A5B2C1" stroke-width="1.5"/>
+<circle cx="94" cy="191" r="4" fill="#A5B2C1" stroke="#A5B2C1" stroke-width="1.5"/>
+<text x="125.00" y="196.00" font-family="Arial, sans-serif" font-size="18" fill="#596B80" font-weight="700" xml:space="preserve">Proposed command</text>
+<text x="64.00" y="247.00" font-family="Menlo, monospace" font-size="23" fill="#172B4D" xml:space="preserve">dsx-workload-exporter --config=config.yaml --validate-config</text>
+<rect x="40" y="331" width="361" height="150" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="62.00" y="374.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Load settings</text>
+<text x="62.00" y="419.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">file · environment · flags</text>
+<rect x="439" y="331" width="361" height="150" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5"/>
+<text x="461.00" y="374.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Validate locally</text>
+<text x="461.00" y="419.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">settings · CEL · source names</text>
+<rect x="839" y="331" width="361" height="150" rx="12" fill="#EFF9F3" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="839" y="347" width="3" height="118" rx="1" fill="#16704A" stroke="#16704A" stroke-width="1.5"/>
+<text x="861.00" y="374.00" font-family="Arial, sans-serif" font-size="24" fill="#172B4D" font-weight="700" xml:space="preserve">Exit with result</text>
+<text x="861.00" y="419.00" font-family="Arial, sans-serif" font-size="22" fill="#596B80" xml:space="preserve">valid: 0 · invalid: nonzero</text>
+<polyline points="411,405 429,405" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="421.01704569498645,409.15601257987333 429,405 421.01704569498645,400.84398742012667" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="810,405 829,405" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="821.0170456949865,409.15601257987333 829,405 821.0170456949865,400.84398742012667" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="40,542 1240,542" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="40.00" y="584.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" font-weight="700" xml:space="preserve">NOT STARTED BY THIS CHECK</text>
+<rect x="40" y="604" width="372" height="61" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="127.28" y="643.00" font-family="Arial, sans-serif" font-size="24" fill="#596B80" xml:space="preserve">Kubernetes clients</text>
+<rect x="454" y="604" width="372" height="61" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="591.31" y="643.00" font-family="Arial, sans-serif" font-size="24" fill="#596B80" xml:space="preserve">Listeners</text>
+<rect x="868" y="604" width="372" height="61" rx="12" fill="#F5F8FC" stroke="#DCE3EC" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="1007.77" y="643.00" font-family="Arial, sans-serif" font-size="24" fill="#596B80" xml:space="preserve">Watches</text>
+<polyline points="40,701 1240,701" fill="none" stroke="#DCE3EC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.00" y="731.00" font-family="Arial, sans-serif" font-size="17" fill="#596B80" xml:space="preserve">Local validation does not check cluster resources or RBAC. The flag is currently unknown.</text>
+</svg>
